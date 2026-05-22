@@ -20,6 +20,9 @@ const inter = Inter({
 })
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_BASE_URL ?? 'https://bijolaf.nl'
+  ),
   title: {
     default: 'Bij Olaf — Massagepraktijk | Rust, Aandacht en Balans',
     template: '%s | Bij Olaf Massagepraktijk',
